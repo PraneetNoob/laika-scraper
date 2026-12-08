@@ -306,16 +306,6 @@ animals:
         - kachua
         - kachhua
         - mendhak
-        - ghoda
-        - ghodi
-        - gadha
-        - gadhe
-        - suar
-        - sooar
-        - hathi
-        - hiran
-        - bhediya
-        - lomdi
     kn:
       verified: false
       terms:
@@ -326,12 +316,6 @@ animals:
         - ame
         - kappe
         - hulu
-        - kudure
-        - kaadu pranigalu
-        - chirathe
-        - nari
-        - kadu hundi
-        - hundi
   large_animals:
     en:
       verified: true
@@ -342,6 +326,90 @@ animals:
         - mule
         - camel
         - elephant
+    hi:
+      verified: false
+      terms:
+        - ghoda
+        - ghodi
+        - gadha
+        - gadhe
+        - hathi
+        - oont
+        - khacchar
+    kn:
+      verified: false
+      terms:
+        - kudure
+        - katte
+        - aane
+  wildlife:
+    en:
+      verified: true
+      terms:
+        - wild animal
+        - wildlife
+        - deer
+        - leopard
+        - jackal
+        - fox
+        - civet
+        - otter
+        - porcupine
+        - wild boar
+        - pig
+        - piglet
+    hi:
+      verified: false
+      terms:
+        - hiran
+        - bhediya
+        - lomdi
+        - suar
+        - sooar
+    kn:
+      verified: false
+      terms:
+        - kaadu pranigalu
+        - chirathe
+        - nari
+        - kadu hundi
+        - hundi
+  small_pets:
+    en:
+      verified: true
+      terms:
+        - rabbit
+        - hamster
+        - guinea pig
+        - fish
+    hi:
+      verified: false
+      terms:
+        - khargosh
+        - machhli
+        - machli
+        - hamster
+        - guinea pig
+    kn:
+      verified: false
+      terms:
+        - mola
+        - meenu
+        - hamster
+        - guinea pig
+  generic:
+    en:
+      verified: true
+      terms:
+        - pet
+        - pets
+        - animal
+        - animals
+        - stray
+        - strays
+        - community dog
+        - community cat
+        - street animal
     hi:
       verified: false
       terms:
@@ -366,67 +434,6 @@ animals:
         - mookaprani
         - bidi prani
         - bidi pranigalu
-  wildlife:
-    en:
-      verified: true
-      terms:
-        - wild animal
-        - wildlife
-        - deer
-        - leopard
-        - jackal
-        - fox
-        - civet
-        - otter
-        - porcupine
-        - wild boar
-        - pig
-        - piglet
-    hi:
-      verified: false
-      terms:
-        - jaanwar
-    kn:
-      verified: false
-      terms:
-        - prani
-  small_pets:
-    en:
-      verified: true
-      terms:
-        - rabbit
-        - hamster
-        - guinea pig
-        - fish
-    hi:
-      verified: false
-      terms:
-        - jaanwar
-    kn:
-      verified: false
-      terms:
-        - prani
-  generic:
-    en:
-      verified: true
-      terms:
-        - pet
-        - pets
-        - animal
-        - animals
-        - stray
-        - strays
-        - community dog
-        - community cat
-        - street animal
-    hi:
-      verified: false
-      terms:
-        - jaanwar
-    kn:
-      verified: false
-      terms:
-        - prani
 situations:
   injured:
     en:

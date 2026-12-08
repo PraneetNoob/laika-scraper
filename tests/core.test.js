@@ -33,6 +33,8 @@ test('word boundaries, urgency, commercial content, ambiguity and recency', () =
   assert.equal(classify({ ...post('dog injured'), published_at: 'not-a-date' }, { now }).candidate, false);
   assert.equal(classify({ ...post('dog injured'), published_at: '2027-01-01' }, { now }).candidate, false);
   assert.equal(classify(post('dog injured politics Bengaluru'), { now }).review_only, true);
+  assert.equal(classify(post('prani sahaya Bengaluru'), { now }).route, 'general_rescue');
+  assert.equal(classify(post('ghoda ghayal Bengaluru'), { now }).route, 'large_animal_specialist');
   assert.equal(locate(post('Domlur')).area_id, null);
   assert.equal(locate({ ...post('Domlur'), bengaluru_source: true }).area_id, 'domlur');
 });
@@ -52,6 +54,8 @@ test('required Bengaluru geotagging examples resolve against downloaded polygons
 test('maps links, source priors and private addresses follow location rules', () => {
   const mapped = locate(post('dog injured https://maps.google.com/?q=12.9345,77.6266'));
   assert.equal(mapped.geo_method, 'maps_link');
+  const pin = locate({ ...post('dog injured'), location: { lat: 12.9345, lon: 77.6266, private_address: 'must not persist' } });
+  assert.equal(pin.private_address, undefined);
   assert.equal(locate({ ...post('dog injured'), source_area_id: 'koramangala' }).geo_confidence, .4);
   const privatePost = locate(post('dog injured at my home Koramangala Bengaluru https://maps.google.com/?q=12.9345,77.6266'));
   assert.equal(privatePost.geo_method, 'gazetteer');

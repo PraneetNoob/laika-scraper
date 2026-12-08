@@ -37,7 +37,7 @@ export function locate(post) {
     const ward = wardAt(pin.lat, pin.lon);
     const fringe = config.areas.find(a => a.city === 'FRINGE' && a.lat != null && haversine(a, pin) <= 10000);
     const nearest = config.areas.filter(a => a.lat != null).sort((a, b) => haversine(a, pin) - haversine(b, pin))[0];
-    return { ...base, ...pin, ...ward, geo_method: pin.method ?? 'pin', geo_confidence: .95, accuracy_m: 30, area_id: nearest && haversine(nearest, pin) < 3000 ? nearest.area_id : null, zone_old: nearest?.zone_old ?? null, city: ward.ward_id ? 'Bengaluru' : fringe ? 'FRINGE' : 'OUT_OF_SCOPE' };
+    return { ...base, lat: pin.lat, lon: pin.lon, ...ward, geo_method: pin.method === 'maps_link' ? 'maps_link' : 'pin', geo_confidence: .95, accuracy_m: 30, area_id: nearest && haversine(nearest, pin) < 3000 ? nearest.area_id : null, zone_old: nearest?.zone_old ?? null, city: ward.ward_id ? 'Bengaluru' : fringe ? 'FRINGE' : 'OUT_OF_SCOPE' };
   }
   const area = match?.area;
   if (area) return { ...base, ...Object.fromEntries(['lat', 'lon', 'ward_id', 'zone_old', 'corporation_new', 'city', 'area_id'].map(k => [k, area[k]])), accuracy_m: area.radius_m, geo_method: 'gazetteer', geo_confidence: area.lat == null ? .4 : privateAddress ? .7 : .8, pincode: pincode ?? area.pincodes[0] ?? null, approximate: true };

@@ -4,7 +4,7 @@ import YAML from 'yaml';
 const brief = fs.readFileSync(process.argv[2], 'utf8').replace(/\r/g, '');
 fs.mkdirSync('config', { recursive: true });
 const write = (name, data) => fs.writeFileSync(`config/${name}.yml`, YAML.stringify(data));
-const split = s => [...new Set(s.split(',').map(t => t.trim().replace(/\s*\([^)]*\)/g, '').toLowerCase()).filter(Boolean))];
+const split = s => [...new Set(s.replace(/\s*\([^)]*\)/g, '').split(',').map(t => t.trim().toLowerCase()).filter(Boolean))];
 const animalText = brief.split('----- 1A. ANIMAL terms -----')[1].split('Spelling variants')[0];
 const headings = ['ENGLISH', 'HINDI / HINGLISH (Latin script)', 'KANNADA / KANGLISH (Latin script)'];
 const languages = ['en', 'hi', 'kn'];
