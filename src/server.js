@@ -18,6 +18,7 @@ export function createServer(store = new Store()) {
       if (req.method === 'GET' && pathname === '/api/incidents') return json(200, store.list().map(publicIncident));
       if (req.method === 'GET' && pathname === '/api/coverage') return json(200, store.coverage());
       if (req.method === 'GET' && pathname === '/api/matches') return json(200, lostFoundMatches(store));
+      if (req.method === 'GET' && pathname === '/api/worker') return json(200, store.deliveryStatus());
       if (req.method === 'GET' && ['/', '/app.js'].includes(pathname)) {
         res.setHeader('Content-Type', pathname === '/' ? 'text/html; charset=utf-8' : 'text/javascript; charset=utf-8');
         return res.end(fs.readFileSync(new URL(pathname === '/' ? '../web/index.html' : '../web/app.js', import.meta.url)));

@@ -27,7 +27,7 @@ function match(entries, text, fuzzy = true) {
     return words.some(w => Math.abs(w.length - e.norm.length) <= 2 && (variant(w) === variant(e.norm) || 1 - distance(w, e.norm) / Math.max(w.length, e.norm.length) >= .85));
   }).map(({ group, lang, term }) => ({ group, lang, term }));
 }
-export function classify(post, { now = new Date(), placeHit = false } = {}) {
+export function classify(post, { now = new Date(), placeHit = false, languageHint } = {}) {
   const text = normalize(`${post.text ?? ''} ${post.ocr_text ?? ''}`);
   const timestamp = new Date(post.updated_at ?? post.published_at);
   if (!Number.isFinite(timestamp.getTime())) return { candidate: false, reason: 'missing_or_invalid_timestamp' };
@@ -35,12 +35,13 @@ export function classify(post, { now = new Date(), placeHit = false } = {}) {
   if (now - timestamp > 14 * 86400_000) return { candidate: false, reason: 'older_than_14_days' };
   const rejection = stop.reject.find(t => contains(text, t));
   if (rejection) return { candidate: false, reason: 'false_positive_or_commercial', rejection };
-  const animalHits = match(animals, text).filter(h => !stop.ambiguous_animals.includes(h.term) && (h.term !== 'bitch' || contains(text, 'dog')));
-  const situationHits = match(situations, text);
+  const allowed = entries => languageHint === 'en' ? entries.filter(e => e.lang === 'en') : entries;
+  const animalHits = match(allowed(animals), text).filter(h => !stop.ambiguous_animals.includes(h.term) && (h.term !== 'bitch' || contains(text, 'dog')));
+  const situationHits = match(allowed(situations), text);
   const candidate = animalHits.length > 0 && (situationHits.length > 0 || placeHit);
   const reviewOnly = stop.review_only.some(t => contains(text, t));
   const low = stop.low_priority.some(t => contains(text, t));
-  let urgency = match(critical, text).length && animalHits.length ? 'CRITICAL' : situationHits.some(h => h.group === 'injured') ? 'HIGH' : low ? 'LOW' : 'MEDIUM';
+  let urgency = match(allowed(critical), text).length && animalHits.length ? 'CRITICAL' : situationHits.some(h => h.group === 'injured') ? 'HIGH' : low ? 'LOW' : 'MEDIUM';
   if (post.reshare_count >= 3 && urgency !== 'CRITICAL') urgency = 'HIGH';
   const langs = new Set([...animalHits, ...situationHits].map(h => h.lang));
   const language = langs.size === 0 ? 'en' : langs.size === 1 ? [...langs][0] : langs.has('hi') && !langs.has('kn') ? 'hinglish' : langs.has('kn') && !langs.has('hi') ? 'kanglish' : 'mixed';

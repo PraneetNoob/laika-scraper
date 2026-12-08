@@ -9,7 +9,11 @@
   },
   "scripts": {
     "test": "node --test",
-    "start": "node src/server.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "worker": "node --env-file-if-exists=.env src/worker.js",
+    "worker:once": "node --env-file-if-exists=.env src/worker.js --once",
+    "worker:loop": "node --env-file-if-exists=.env src/worker.js --loop",
+    "status": "node --env-file-if-exists=.env src/status.js",
     "demo": "node src/cli.js demo",
     "coverage": "node src/cli.js coverage",
     "poll": "node src/cli.js poll",

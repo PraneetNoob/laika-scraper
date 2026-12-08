@@ -35,3 +35,9 @@ jobs:
       - run: psql -h localhost -U postgres -d laika_test -f db/schema.sql -f db/smoke.sql
         env:
           PGPASSWORD: test-only-password
+      - name: Verify Supabase state, outbox and restricted access
+        run: |
+          psql -h localhost -U postgres -d laika_test -c "CREATE ROLE anon; CREATE ROLE authenticated; CREATE ROLE service_role BYPASSRLS;"
+          psql -h localhost -U postgres -d laika_test -f db/supabase.sql -f db/supabase-smoke.sql
+        env:
+          PGPASSWORD: test-only-password

@@ -1,6 +1,6 @@
 # LAIKA Scraper
 
-Bengaluru animal rescue signal intake, multilingual filtering, geotagging, human review and coverage reporting.
+Bengaluru animal rescue collection with continuous polling, persistent checkpoints, a signed backend webhook, multilingual filtering and human review.
 
 Authored by Praneet Sriram for the Laika project.
 
@@ -12,6 +12,7 @@ Requires Node.js 24 or newer. No API keys or paid services are needed for the lo
 npm ci
 npm test
 npm run demo
+npm run worker:once
 npm start
 ```
 
@@ -19,13 +20,25 @@ Open <http://127.0.0.1:3000>. Paste a rescue report and its original timestamp. 
 
 `npm run demo` uses an in-memory database and does not leave invented incidents in the real queue. Persistent local data lives in `var/`, which Git ignores. Never commit real incident data, credentials, contacts, screenshots, or a local database.
 
+## Continuous worker and backend delivery
+
+```sh
+npm run worker:once   # One collection/delivery cycle; used by scheduled GitHub Actions.
+npm run worker:loop   # Continuous polling; used by Docker / Render / Railway.
+npm run status       # Source checkpoints and delivery backlog.
+```
+
+No backend yet? The worker defaults to a signed local mock receiver that logs original source links and stores cases. Locally it stores cases in SQLite; with `LAIKA_STATE_DRIVER=supabase`, mock cases and worker state persist in Supabase across scheduled runs. Set `LAIKA_INGEST_URL` and `LAIKA_INGEST_SECRET` to switch to a real backend. No code change is needed. New candidates are sent immediately as `pending` review, with at-least-once delivery, stable idempotency keys, HMAC-SHA256 signatures and retries. Human confirmation is still required before volunteer dispatch.
+
+See **[webhook schema and signature example](docs/api.md)** and **[GitHub Actions / Supabase / Docker setup](docs/deployment.md)**. The GitHub workflow polls every five minutes after you provision Supabase, add repository secrets and enable `LAIKA_SCHEDULE_ENABLED`. It is shipped disabled until that setup is complete. GitHub schedules can be delayed; Docker loop mode is the path for tighter polling intervals. No system can guarantee every emergency post anywhere on the internet.
+
 ## What works
 
 - Editable `config/keywords.yml`, `config/areas_blr.yml`, and `config/stopwords.yml`, validated at startup and in tests.
 - English, Hindi Latin-script and Kannada Latin-script keywords from the supplied brief. Non-English terms remain `verified: false` for native-speaker review. Limited native-script aliases are encoded as code points with English glosses.
 - Word-boundary matching, spelling variants, fuzzy matching for long non-English terms, recency checks, urgency, commercial false-positive rejection and specialist routing suggestions.
 - Gazetteer lookup and coordinate/map-link parsing, point-in-polygon lookup against a downloaded 369-ward map, ambiguous-place handling, fringe/out-of-scope tagging and source priors. All gazetteer centers remain approximate and require human review.
-- Manual web intake, explicit OCR-text input in the library, bounded RSS/Atom ingestion, graceful unavailable-source handling, duplicate suggestions and lost/found proximity matching.
+- Manual web intake, explicit OCR-text input in the library, continuous RSS/Atom ingestion, optional official Telegram bot/Reddit OAuth adapters, unavailable-source handling, duplicate suggestions and lost/found proximity matching.
 - Human confirmation/rejection, per-term feedback, a coverage ledger, dark-area reports, incident counts and response-time medians when response timestamps exist.
 - Image re-encoding that removes EXIF, XMP and IPTC. This is a library function tested independently; the web form accepts text only.
 - Local SQLite persistence. A separate PostGIS schema supplies spatial indexes and advisory verified-responder routing queries.
@@ -33,7 +46,7 @@ Open <http://127.0.0.1:3000>. Paste a rescue report and its original timestamp. 
 
 ## Enable sources
 
-No feed is enabled by default. The named NGOs, social channels and news publishers in the brief are discovery suggestions, not assumed working integrations. Add feeds you are permitted to use to `config/sources.yml`:
+The Hindu Bengaluru and Deccan Herald RSS feeds are enabled and were live-checked. They are supplemental news sources, not a comprehensive rescue feed. Original article links accompany each case as `source_url`. Telegram intake and Reddit OAuth adapters are implemented but disabled until credentials and permitted sources are configured. Add additional feeds you are permitted to use to `config/sources.yml`:
 
 ```yaml
 sources:
@@ -54,7 +67,7 @@ npm run queries -- 20
 npm run verify
 ```
 
-Poll manually or with your own scheduler, at most once every 15 minutes per feed. Each run fetches each enabled feed once, caps response size and accepted input count, and pauses between sources. Redirects, login walls, blocks and quotas stop that source for the run; there is no evasion or automatic retry. Feed timestamps must be present and within 14 days. Mark a source Bengaluru-specific only after verifying its scope. Public reachability alone does not grant permission to reuse content.
+The worker respects per-source polling intervals, conditional requests and 429 Retry-After. Feed bodies are bounded to 2 MB, but there is no silent first-100-items cutoff. Temporary source failures back off; permission/login/block errors suspend the source until corrected. Redirects are not followed and blocks are not bypassed. Missing feed times are marked estimated; posts known to be older than 14 days are filtered. Mark a source Bengaluru-specific only after verifying its scope. Public reachability alone does not grant permission to reuse content.
 
 For operational reports, schedule `npm run coverage` daily and `node src/cli.js precision` weekly yourself. No emails, messages, GitHub scheduled collection jobs or future automations are enabled by this repository.
 
@@ -76,12 +89,12 @@ Posts are untrusted data. They never execute commands or become system instructi
 
 ## Acceptance status and remaining integrations
 
-This is a runnable core based on the **addendum only**; the referenced main prompt was not provided. It is not an unattended dispatch service. The following requirements still need implementation or validated operational data:
+This is a runnable collector based on the **addendum only**; the referenced main prompt was not provided. It continuously sends unverified candidates to backend intake, not directly to volunteers. The following requirements still need implementation or validated operational data:
 
 - Native-speaker verification, complete native-script recognition, full species-specific translations, and English translation of all Hindi/Kannada reports.
 - Human review of all gazetteer coordinates; complete postcodes and eight-old-zone assignments; unresolved seeds; block/phase/sector detail; full BMRCL station/GTFS and landmark imports.
 - Screenshot upload/OCR, EXIF GPS extraction, short maps-link expansion, online structured-address and pincode-only geocoding, and optional structured extraction fallback. Unresolved locations stay unknown.
-- Official Reddit/Telegram/Instagram/WhatsApp/NGO connectors and source permissions. RSS and manual intake are the implemented connectors.
+- Approved credentials for the implemented Reddit/Telegram adapters; Instagram/WhatsApp/NGO-specific connectors and source permissions.
 - Verified responder identities, PostGIS application integration, protected exact-location release on case acceptance, authenticated deployment, real notifications and response/volunteer administration.
 - Poisoning-cluster detection, image-hash duplicates, gore detection/blur, takedown/retention administration and legal/privacy review before deployment.
 

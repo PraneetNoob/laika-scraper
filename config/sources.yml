@@ -1,3 +1,38 @@
-sources: []
-note: Add permission-appropriate public RSS/Atom feeds. No source is assumed
-  active until a successful poll.
+sources:
+  - id: hindu_bengaluru
+    type: rss
+    url: https://www.thehindu.com/news/cities/bangalore/feeder/default.rss
+    permission: public_feed
+    enabled: true
+    bengaluru_source: true
+    poll_interval_seconds: 300
+    language_hint: en
+    require_headline_animal: true
+  - id: deccan_herald
+    type: rss
+    url: https://www.deccanherald.com/stories.rss
+    permission: public_feed
+    enabled: true
+    bengaluru_source: false
+    poll_interval_seconds: 300
+    language_hint: en
+    require_headline_animal: true
+    scope_policy: headline_or_url_bengaluru
+  - id: reddit_bangalore
+    type: reddit_oauth
+    permission: official_api
+    subreddit: bangalore
+    enabled: false
+    bengaluru_source: true
+    poll_interval_seconds: 60
+  - id: volunteer_telegram
+    type: telegram_bot
+    permission: bot_intake
+    token_env: TELEGRAM_BOT_TOKEN
+    enabled: false
+    bengaluru_source: true
+    poll_interval_seconds: 5
+    # Use a dedicated bot and allowlist authorized chat IDs before enabling.
+    allowed_chat_ids: []
+note: News feeds are supplementary signals, not complete rescue coverage. Telegram
+  receives only messages delivered to the configured bot, not arbitrary channels.

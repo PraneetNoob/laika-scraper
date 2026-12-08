@@ -1,0 +1,34 @@
+name: Continuous collection
+on:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: laika-collector
+  cancel-in-progress: false
+jobs:
+  collect:
+    # Enable this repository variable after db/supabase.sql and secrets are ready.
+    if: vars.LAIKA_SCHEDULE_ENABLED == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      LAIKA_STATE_DRIVER: supabase
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      LAIKA_INGEST_URL: ${{ secrets.LAIKA_INGEST_URL }}
+      LAIKA_INGEST_SECRET: ${{ secrets.LAIKA_INGEST_SECRET }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+      REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Collect and deliver with durable Supabase state
+        run: npm run worker:once

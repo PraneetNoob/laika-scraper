@@ -1,0 +1,10 @@
+services:
+  collector:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - laika-state:/app/var
+    stop_grace_period: 30s
+volumes:
+  laika-state:
