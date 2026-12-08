@@ -1,0 +1,59 @@
+reject:
+  - hot dog
+  - hot dogs
+  - dogfight
+  - dog walker job
+  - dog food sale
+  - dog training class
+  - sick as a dog
+  - cat exam
+  - cat preparation
+  - cat 6 cable
+  - caterpillar machinery
+  - cat machinery
+  - cat walk
+  - monkey patching
+  - monkey business
+  - python programming
+  - python developer
+  - python job
+  - pets allowed
+  - pet shop
+  - pet products
+  - pet spa
+  - grooming
+  - boarding
+  - for sale
+  - kennel club registered
+  - buy puppies
+  - meme
+  - joke
+review_only:
+  - politics
+  - communal
+  - election
+  - religious
+  - community name
+ambiguous_animals:
+  - lab
+  - pom
+  - sand
+  - hosa
+  - kid
+low_priority:
+  - adoption
+  - adopt
+  - foster
+  - rehome
+  - awareness
+  - up for adoption
+  - dattu
+  - god lena
+outside_cities:
+  - mysuru
+  - mysore
+  - hyderabad
+  - chennai
+  - delhi
+  - mumbai
+  - pune

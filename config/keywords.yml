@@ -1,0 +1,1084 @@
+animals:
+  dogs:
+    en:
+      verified: true
+      terms:
+        - dog
+        - dogs
+        - puppy
+        - puppies
+        - pup
+        - pups
+        - stray dog
+        - street dog
+        - pariah dog
+        - indie dog
+        - desi dog
+        - pet dog
+        - bitch
+        - labrador
+        - lab
+        - golden retriever
+        - german shepherd
+        - gsd
+        - pug
+        - beagle
+        - husky
+        - shih tzu
+        - pomeranian
+        - pom
+        - spitz
+        - dachshund
+        - rottweiler
+        - doberman
+        - lhasa apso
+    hi:
+      verified: false
+      terms:
+        - kutta
+        - kutte
+        - kutiya
+        - kuttiya
+        - kutta-kutiya
+        - pilla
+        - pille
+        - puppy
+        - kutte ka bachcha
+        - kutte ke bachche
+    kn:
+      verified: false
+      terms:
+        - nayi
+        - naayi
+        - naai
+        - nayigalu
+        - nayi mari
+        - naayi mari
+        - nayi mage
+        - thotti nayi
+        - bidi nayi
+        - beedhi nayi
+        - bidhi nayi
+  cats:
+    en:
+      verified: true
+      terms:
+        - cat
+        - cats
+        - kitten
+        - kittens
+        - stray cat
+        - street cat
+        - tomcat
+        - persian cat
+        - siamese cat
+        - bengal cat
+        - indie cat
+    hi:
+      verified: false
+      terms:
+        - billi
+        - billiya
+        - billa
+        - billi ka bachcha
+        - billi ke bachche
+        - bilauta
+    kn:
+      verified: false
+      terms:
+        - bekku
+        - bekkina mari
+        - bekkugalu
+        - kaadu bekku
+        - mari bekku
+  cattle:
+    en:
+      verified: true
+      terms:
+        - cow
+        - cows
+        - calf
+        - calves
+        - bull
+        - ox
+        - bullock
+        - buffalo
+        - cattle
+        - stray cow
+        - stray cattle
+        - heifer
+        - goat
+        - kid goat
+        - sheep
+        - lamb
+    hi:
+      verified: false
+      terms:
+        - gaay
+        - gai
+        - gaya
+        - gau
+        - gau mata
+        - gaumata
+        - bail
+        - saand
+        - sand
+        - bachda
+        - bachhda
+        - bachhra
+        - bhains
+        - bhaisa
+        - pada
+        - bakri
+        - bakra
+        - bhed
+    kn:
+      verified: false
+      terms:
+        - hasu
+        - hasugalu
+        - dana
+        - kone
+        - kanru
+        - kantu
+        - eddu
+        - ettu
+        - kante
+        - emme
+        - eruma
+        - bhairi
+        - yeruma
+        - aadu
+        - kuri
+        - kurigalu
+        - tokal
+  birds:
+    en:
+      verified: true
+      terms:
+        - bird
+        - birds
+        - crow
+        - pigeon
+        - dove
+        - parrot
+        - parakeet
+        - myna
+        - kite
+        - eagle
+        - owl
+        - owlet
+        - sparrow
+        - heron
+        - egret
+        - crane
+        - peacock
+        - peahen
+        - duck
+        - duckling
+        - hen
+        - chicken
+        - rooster
+        - koel
+        - bulbul
+        - hornbill
+        - bat
+        - fruit bat
+        - flying fox
+    hi:
+      verified: false
+      terms:
+        - chidiya
+        - chidiyaa
+        - pakshi
+        - parinda
+        - kabootar
+        - kabutar
+        - kaua
+        - kauwa
+        - tota
+        - mor
+        - cheel
+        - ullu
+        - bagula
+        - murga
+        - murgi
+        - battakh
+        - chamgadar
+    kn:
+      verified: false
+      terms:
+        - hakki
+        - hakkigalu
+        - kaage
+        - kaagegalu
+        - gubbi
+        - gubbachi
+        - paarivala
+        - parivala
+        - gini
+        - giliyu
+        - nemili
+        - navilu
+        - kokkare
+        - koli
+        - bathu
+        - haddu
+        - googe
+        - goobe
+        - kogile
+        - mayilu
+        - nagale
+  monkeys:
+    en:
+      verified: true
+      terms:
+        - monkey
+        - monkeys
+        - macaque
+        - langur
+        - baby monkey
+    hi:
+      verified: false
+      terms:
+        - bandar
+        - bandar ka bachcha
+        - langur
+    kn:
+      verified: false
+      terms:
+        - kothi
+        - kothigalu
+        - mangana
+        - manga
+        - kothi mari
+  snakes:
+    en:
+      verified: true
+      terms:
+        - snake
+        - cobra
+        - rat snake
+        - python
+        - viper
+        - krait
+        - sand boa
+        - snake in house
+    hi:
+      verified: false
+      terms:
+        - saanp
+        - sanp
+        - naag
+        - nag
+        - ajgar
+        - saanp nikla
+        - saanp ghar mein
+    kn:
+      verified: false
+      terms:
+        - haavu
+        - havu
+        - nagara haavu
+        - naagara haavu
+        - horaku haavu
+        - hebbaavu
+        - hebbamu
+  other:
+    en:
+      verified: true
+      terms:
+        - squirrel
+        - mongoose
+        - monitor lizard
+        - lizard
+        - gecko
+        - tortoise
+        - turtle
+        - frog
+        - toad
+    hi:
+      verified: false
+      terms:
+        - gilehri
+        - nevla
+        - chhipkali
+        - kachua
+        - kachhua
+        - mendhak
+        - ghoda
+        - ghodi
+        - gadha
+        - gadhe
+        - suar
+        - sooar
+        - hathi
+        - hiran
+        - bhediya
+        - lomdi
+    kn:
+      verified: false
+      terms:
+        - alilu
+        - mungisi
+        - uduma
+        - aame
+        - ame
+        - kappe
+        - hulu
+        - kudure
+        - kaadu pranigalu
+        - chirathe
+        - nari
+        - kadu hundi
+        - hundi
+  large_animals:
+    en:
+      verified: true
+      terms:
+        - horse
+        - pony
+        - donkey
+        - mule
+        - camel
+        - elephant
+    hi:
+      verified: false
+      terms:
+        - awara
+        - aawara
+        - awaara
+        - lawaris
+        - lawaaris
+        - jaanwar
+        - janwar
+        - pashu
+        - bezubaan
+        - bezuban
+        - maasoom
+        - masum
+    kn:
+      verified: false
+      terms:
+        - prani
+        - pranigalu
+        - mooka prani
+        - mookaprani
+        - bidi prani
+        - bidi pranigalu
+  wildlife:
+    en:
+      verified: true
+      terms:
+        - wild animal
+        - wildlife
+        - deer
+        - leopard
+        - jackal
+        - fox
+        - civet
+        - otter
+        - porcupine
+        - wild boar
+        - pig
+        - piglet
+    hi:
+      verified: false
+      terms:
+        - jaanwar
+    kn:
+      verified: false
+      terms:
+        - prani
+  small_pets:
+    en:
+      verified: true
+      terms:
+        - rabbit
+        - hamster
+        - guinea pig
+        - fish
+    hi:
+      verified: false
+      terms:
+        - jaanwar
+    kn:
+      verified: false
+      terms:
+        - prani
+  generic:
+    en:
+      verified: true
+      terms:
+        - pet
+        - pets
+        - animal
+        - animals
+        - stray
+        - strays
+        - community dog
+        - community cat
+        - street animal
+    hi:
+      verified: false
+      terms:
+        - jaanwar
+    kn:
+      verified: false
+      terms:
+        - prani
+situations:
+  injured:
+    en:
+      verified: true
+      terms:
+        - injured
+        - hurt
+        - wounded
+        - bleeding
+        - blood
+        - bloodied
+        - bleeding badly
+        - accident
+        - hit by car
+        - hit by bike
+        - hit and run
+        - run over
+        - knocked down
+        - fractured
+        - broken leg
+        - broken bone
+        - limping
+        - can't walk
+        - cannot walk
+        - not moving
+        - unconscious
+        - collapsed
+        - dying
+        - critical
+        - severe
+        - maggots
+        - maggot wound
+        - open wound
+        - deep wound
+        - burns
+        - burnt
+        - acid
+        - scalded
+        - poisoned
+        - poison
+        - vomiting
+        - seizure
+        - fits
+        - paralysed
+        - paralyzed
+        - mange
+        - tick fever
+        - parvo
+        - parvovirus
+        - distemper
+        - rabies suspected
+        - dog bite victim
+        - electrocuted
+        - shock
+        - tied and beaten
+        - thrown
+        - abused
+        - cruelty
+        - beaten
+        - stoned
+        - dragged
+        - tied up
+        - tail cut
+        - ear cut
+        - eye injury
+        - eye popped
+        - hanging
+        - stuck
+    hi:
+      verified: false
+      terms:
+        - ghayal
+        - ghaayal
+        - zakhmi
+        - zakhm
+        - chot
+        - chot lagi
+        - chot lag gayi
+        - khoon
+        - khoon beh raha
+        - khoon nikal raha
+        - accident ho gaya
+        - accident hua
+        - haadsa
+        - takkar
+        - takkar maar di
+        - gaadi ne maara
+        - gaadi ne uda diya
+        - tooti taang
+        - taang tooti
+        - haddi toot gayi
+        - langda
+        - langda raha
+        - chal nahi pa raha
+        - uth nahi pa raha
+        - behosh
+        - bimar
+        - bimaar
+        - marne wala
+        - mar raha
+        - dard
+        - dard mein
+        - tadap raha
+        - tadap rahi
+        - keede pad gaye
+        - keede
+        - jala hua
+        - jal gaya
+        - zeher
+        - zehar khilaya
+        - pitaai
+        - maara
+        - mara pita
+        - krurta
+        - atyachar
+        - tadapna
+    kn:
+      verified: false
+      terms:
+        - gaayagonda
+        - gaayagondide
+        - gayagondide
+        - gaaya
+        - gayagolli
+        - gaayavaagide
+        - debbe
+        - debbe bidde
+        - rakta
+        - rakta barthide
+        - rakta sorutide
+        - rakta suriyuttide
+        - aksident
+        - aksident aagide
+        - vahana dikki
+        - gaadi dikki hodedide
+        - kaalu muridide
+        - kaalu murido
+        - kaalu muri
+        - mooluke muridide
+        - nadeyoke aagolla
+        - edduroke aagolla
+        - edduru aagolla
+        - spruhe illa
+        - hosa
+        - saayuttide
+        - saaytha ide
+        - novu
+        - novinalli
+        - novu tintha ide
+        - huzhu
+        - huzhu aagide
+        - hoorugide
+        - suttidhe
+        - vishakodi
+        - vishavannu
+        - hodedu
+        - hodethu
+        - hinse
+        - krurate
+        - katte
+        - katti hakide
+  lost:
+    en:
+      verified: true
+      terms:
+        - lost
+        - missing
+        - lost dog
+        - lost cat
+        - missing dog
+        - missing cat
+        - missing pet
+        - gone missing
+        - went missing
+        - ran away
+        - runaway
+        - escaped
+        - strayed
+        - last seen
+        - not come home
+        - has not returned
+        - please find
+        - help find
+        - reward
+        - finder will be rewarded
+        - microchipped
+        - wearing collar
+        - collar and tag
+        - lost near
+        - missing since
+        - found missing
+    hi:
+      verified: false
+      terms:
+        - kho gaya
+        - kho gayi
+        - kho gaye
+        - khoya
+        - khoyi
+        - gum
+        - gum ho gaya
+        - gum ho gayi
+        - gumshuda
+        - lapata
+        - laapata
+        - bhaag gaya
+        - bhaag gayi
+        - bhag gaya
+        - bhaag gaya hai
+        - ghar nahi aaya
+        - wapas nahi aaya
+        - dhoondh rahe
+        - dhundh rahe
+        - talash
+        - talaash
+        - inaam
+        - inam
+        - collar pehna hai
+        - kahin dikhe
+        - dikhe to batayein
+    kn:
+      verified: false
+      terms:
+        - kaledu hogide
+        - kaledu hoythu
+        - kaledhogide
+        - kaledogide
+        - kanapaagide
+        - kaanuttilla
+        - kaanisthilla
+        - kanisutilla
+        - kaanade hogide
+        - odi hogide
+        - ode hogide
+        - manege baralilla
+        - manege bandilla
+        - hudukuttiddivi
+        - hudukthaidivi
+        - huduki
+        - bahumaana
+        - bahumana
+        - collar ide
+        - belt ide
+        - kaanisidare thilisi
+        - yaaradru nodidira
+        - nodidira
+        - kandare heli
+  found:
+    en:
+      verified: true
+      terms:
+        - found
+        - found dog
+        - found cat
+        - found puppy
+        - found kitten
+        - rescued
+        - picked up
+        - stray
+        - lost and found
+        - looks lost
+        - wandering
+        - roaming
+        - owner needed
+        - whose dog
+        - whose cat
+        - anyone's dog
+        - looking for owner
+        - abandoned
+        - dumped
+        - left behind
+        - left on road
+        - thrown on road
+        - thrown in dustbin
+        - left in box
+        - in a bag
+        - in a sack
+        - orphan
+        - orphaned
+        - motherless
+        - mother died
+        - mother missing
+        - newborn
+        - new born
+        - eyes closed
+        - tiny
+        - week old
+        - days old
+        - needs home
+        - up for adoption
+        - urgent adoption
+        - foster needed
+        - temporary foster
+        - fosterer needed
+        - shelter needed
+        - rehome
+        - rehoming
+        - giveaway
+        - free to good home
+    hi:
+      verified: false
+      terms:
+        - mila
+        - mili
+        - mile
+        - mila hai
+        - mil gaya
+        - mil gayi
+        - awara
+        - lawaris
+        - lawaaris
+        - akela
+        - akeli
+        - sadak par
+        - sadak pe
+        - chhod diya
+        - chhod gaye
+        - fenk diya
+        - fenk gaye
+        - kachre mein
+        - dabbe mein
+        - thaili mein
+        - bori mein
+        - anaath
+        - anaathh
+        - maa mar gayi
+        - maa nahi hai
+        - nanha
+        - nanhe
+        - naya janma
+        - god lena
+        - god lene ke liye
+        - adopt
+        - adoption
+        - gharwale chahiye
+        - naya ghar
+        - temporary ghar
+        - foster chahiye
+        - free mein
+    kn:
+      verified: false
+      terms:
+        - sikkide
+        - sikkithu
+        - sikkidhe
+        - sikkiruvudu
+        - sikkideyaa
+        - anaathe
+        - anaatha
+        - anathe
+        - bidi
+        - bittu hogidare
+        - bittu hodaru
+        - bitthu hodru
+        - raste mele
+        - raste alli
+        - kasada tottiyalli
+        - kasadalli
+        - dabbi alli
+        - chilada alli
+        - thaayi saayuttu
+        - thayi illa
+        - thayi illade
+        - hasu kandu
+        - hosa
+        - dattu
+        - dattu beku
+        - dattu tegedukolli
+        - dattu kodthini
+        - mane beku
+        - mane bekagide
+        - foster beku
+        - nodkolli
+        - nodkolakke
+        - uchita
+        - free kodtini
+  trapped:
+    en:
+      verified: true
+      terms:
+        - trapped
+        - stuck
+        - stuck in
+        - fell in
+        - fallen in
+        - fell into well
+        - stuck in drain
+        - stuck in manhole
+        - stuck in borewell
+        - stuck in tree
+        - stuck on roof
+        - stuck on terrace
+        - stuck on wall
+        - stuck in net
+        - tangled in kite string
+        - manja
+        - manjha
+        - glass manja
+        - entangled
+        - caught in wire
+        - caught in fence
+        - caught in trap
+        - caught in glue trap
+        - glue trap
+        - stuck in sofa
+        - stuck in car engine
+        - under a car
+        - under vehicle
+        - in the engine
+        - locked in
+        - locked inside
+        - locked in a house
+        - locked in a flat
+        - left locked
+        - abandoned flat
+        - tied up
+        - chained
+        - chained without food
+        - no water
+        - no food
+        - starving
+        - emaciated
+        - skin and bones
+        - heatstroke
+        - dehydrated
+        - drowning
+        - flooded
+        - in flood water
+        - swept away
+        - rescue
+        - rescue needed
+        - need rescue
+        - urgent rescue
+        - please rescue
+        - need help
+        - urgent help
+        - sos
+        - emergency
+        - help needed
+        - anyone nearby
+        - please help
+        - please share
+        - kindly share
+        - please rt
+        - immediate
+        - snake in house
+        - snake in bathroom
+        - snake in bike
+    hi:
+      verified: false
+      terms:
+        - fasa
+        - fasi
+        - fase
+        - fasa hua
+        - fasa hai
+        - phasa
+        - phasi
+        - phanse
+        - phans gaya
+        - phans gayi
+        - gir gaya
+        - gir gayi
+        - kuen mein gir gaya
+        - naale mein
+        - naale mein fasa
+        - gutter mein
+        - manhole mein
+        - tree par fasa
+        - ped par fasa
+        - chhat par fasa
+        - deewar par fasa
+        - manjha
+        - manjhe mein
+        - manjhe mein uljha
+        - tar mein
+        - jaal mein
+        - band
+        - band kar diya
+        - ghar mein band
+        - flat mein band
+        - zanjeer mein
+        - baandh kar rakha
+        - bhookha
+        - bhookhi
+        - bhukha
+        - pyaasa
+        - pyaasi
+        - paani nahi
+        - khana nahi
+        - kamzor
+        - dubla
+        - loo lag gayi
+        - dub raha
+        - bachao
+        - bachaao
+        - jaldi bachao
+        - madad
+        - madad chahiye
+        - madad karo
+        - turant madad
+        - jaldi
+        - jaldi karo
+        - emergency
+        - plz help
+        - kripya
+        - kripya share karein
+        - share karo
+        - aage badhao
+        - ghar mein saanp
+    kn:
+      verified: false
+      terms:
+        - sikkikondide
+        - sikkihaakikondide
+        - sikku
+        - sikkibitte
+        - bidde
+        - bittu hoyithu
+        - baaviyalli bidde
+        - baavi alli
+        - ooda alli
+        - odeyalli
+        - chaduralli
+        - drainage alli
+        - manhole alli
+        - mara mele
+        - marada mele
+        - chavani mele
+        - maadi mele
+        - gode mele
+        - gode mele ide
+        - daarada
+        - daaradalli
+        - jaala
+        - jaalada alli
+        - kattidaare
+        - kattihaaki
+        - kattidru
+        - saakalu
+        - saakalu bandha
+        - hasiddide
+        - hasivu
+        - neerilla
+        - neeru illa
+        - aahaara illa
+        - thinodakke illa
+        - bisilu
+        - bisilinalli
+        - raksha
+        - rakshisi
+        - kaapadi
+        - kaapaadi
+        - kaapadi pls
+        - kaapaadisi
+        - sahaya
+        - sahaaya
+        - sahaya beku
+        - tatkshana sahaya
+        - badi
+        - tumba urgent
+        - immediate
+        - share madi
+        - share maadi
+        - dayavittu
+        - dayavittu help
+        - dayavittu sahaya
+        - mane alli haavu
+        - haavu bandide
+        - haavu sikkide
+critical:
+  en:
+    verified: true
+    terms:
+      - trapped
+      - drowning
+      - hit by
+      - bleeding
+      - maggots
+      - poison
+      - poisoned
+      - newborn
+      - new born
+      - dumped
+      - thrown in dustbin
+      - electrocuted
+  hi:
+    verified: false
+    terms:
+      - khoon
+      - zeher
+      - zehar khilaya
+      - keede pad gaye
+      - fenk diya
+      - kachre mein
+      - dub raha
+      - phans gaya
+      - fasa
+  kn:
+    verified: false
+    terms:
+      - rakta
+      - vishakodi
+      - sikkikondide
+      - kasada tottiyalli
+      - baaviyalli bidde
+variants:
+  - aa/a
+  - ee/i
+  - oo/u
+  - th/t
+  - dh/d
+  - kh/k
+  - v/w
+native_script_aliases:
+  - codepoints: 0915 0941 0924 094d 0924 093e
+    latin: kutta
+    english: dog
+    language: hi
+    verified: false
+  - codepoints: 092c 093f 0932 094d 0932 0940
+    latin: billi
+    english: cat
+    language: hi
+    verified: false
+  - codepoints: 0918 093e 092f 0932
+    latin: ghayal
+    english: injured
+    language: hi
+    verified: false
+  - codepoints: 092e 0926 0926
+    latin: madad
+    english: help
+    language: hi
+    verified: false
+  - codepoints: 0ca8 0cbe 0caf 0cbf
+    latin: nayi
+    english: dog
+    language: kn
+    verified: false
+  - codepoints: 0cac 0cc6 0c95 0ccd 0c95 0cc1
+    latin: bekku
+    english: cat
+    language: kn
+    verified: false
+  - codepoints: 0c97 0cbe 0caf
+    latin: gaaya
+    english: wound
+    language: kn
+    verified: false
+  - codepoints: 0cb8 0cb9 0cbe 0caf
+    latin: sahaya
+    english: help
+    language: kn
+    verified: false

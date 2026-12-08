@@ -1,0 +1,4135 @@
+verification_date: 2026-12-08
+administrative_status: OpenCity and government notifications mirrored by
+  OpenCity; direct official host unavailable
+corporation_ward_counts:
+  Central: 63
+  East: 50
+  North: 72
+  South: 72
+  West: 112
+ward_count: 369
+boundary_source: https://kaun.city/bengaluru-gba-369.geojson
+upstream_source: https://data.opencity.in/dataset/gba-wards-delimitation-2025
+old_zones:
+  - Bommanahalli
+  - Dasarahalli
+  - East
+  - Mahadevapura
+  - Rajarajeshwari Nagar
+  - South
+  - West
+  - Yelahanka
+areas:
+  - area_id: mg-road
+    canonical_name: MG Road
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:25
+    lat: 12.9755264
+    lon: 77.6067902
+    pincodes:
+      - "560001"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Mahatma Gandhi Road
+  - area_id: brigade-road
+    canonical_name: Brigade Road
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:25
+    lat: 12.9736353
+    lon: 77.6075295
+    pincodes:
+      - "560001"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Brigade Road
+  - area_id: residency-road
+    canonical_name: Residency Road
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:25
+    lat: 12.9692682
+    lon: 77.6022207
+    pincodes:
+      - "560025"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Residency Road
+  - area_id: richmond-town
+    canonical_name: Richmond Town
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:31
+    lat: 12.963555
+    lon: 77.6015856
+    pincodes:
+      - "560025"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Richmond Town
+  - area_id: shanthinagar
+    canonical_name: Shanthinagar
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:31
+    lat: 12.9578068
+    lon: 77.5994161
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Shanthinagar
+  - area_id: shivajinagar
+    canonical_name: Shivajinagar
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:5
+    lat: 12.9855286
+    lon: 77.6054496
+    pincodes:
+      - "560051"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Shivajinagar
+  - area_id: cubbon-park
+    canonical_name: Cubbon Park
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:4
+    lat: 12.9742535
+    lon: 77.5921906
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Cubbon Park
+  - area_id: vasanth-nagar
+    canonical_name: Vasanth Nagar
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:3
+    lat: 12.9921738
+    lon: 77.591459
+    pincodes:
+      - "560052"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Vasanth Nagar
+  - area_id: seshadripuram
+    canonical_name: Seshadripuram
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:60
+    lat: 12.9946631
+    lon: 77.5747183
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Seshadripuram
+  - area_id: malleshwaram
+    canonical_name: Malleshwaram
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:53
+    lat: 13.0027353
+    lon: 77.5703253
+    pincodes:
+      - "560003"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Malleswaram
+  - area_id: sadashivanagar
+    canonical_name: Sadashivanagar
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:50
+    lat: 13.0110193
+    lon: 77.5808641
+    pincodes:
+      - "560080"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sadashivanagar
+  - area_id: palace-guttahalli
+    canonical_name: Palace Guttahalli
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:51
+    lat: 12.999489
+    lon: 77.5843469
+    pincodes:
+      - "560006"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Palace Guttahalli
+  - area_id: vyalikaval
+    canonical_name: Vyalikaval
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:52
+    lat: 13.0042636
+    lon: 77.5751704
+    pincodes:
+      - "560003"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Vyalikaval
+  - area_id: high-grounds
+    canonical_name: High Grounds
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:4
+    lat: 12.9865133
+    lon: 77.5830766
+    pincodes:
+      - "560001"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: High Grounds
+  - area_id: cunningham-road
+    canonical_name: Cunningham Road
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:3
+    lat: 12.9884215
+    lon: 77.5939051
+    pincodes:
+      - "560052"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Cunningham Road
+  - area_id: ulsoor
+    canonical_name: Ulsoor
+    aliases:
+      - Ulsoor (Halasuru)
+      - Halasuru
+      - Halasuru
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:8
+    lat: 12.9778793
+    lon: 77.6246697
+    pincodes:
+      - "560042"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Halasuru
+  - area_id: frazer-town
+    canonical_name: Frazer Town
+    aliases:
+      - Fraser Town
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:47
+    lat: 12.9975851
+    lon: 77.6136744
+    pincodes:
+      - "560005"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Frazer Town
+  - area_id: cox-town
+    canonical_name: Cox Town
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:10
+    lat: 12.9934858
+    lon: 77.6251081
+    pincodes:
+      - "560005"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Cox Town
+  - area_id: benson-town
+    canonical_name: Benson Town
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:2
+    lat: 12.997343
+    lon: 77.6036815
+    pincodes:
+      - "560046"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Benson Town
+  - area_id: fraser-town
+    canonical_name: Fraser Town
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:46
+    lat: 13.0027542
+    lon: 77.6157507
+    pincodes:
+      - "560005"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Clarence High School
+  - area_id: cooke-town
+    canonical_name: Cooke Town
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:36
+    lat: 13.0021998
+    lon: 77.6251814
+    pincodes:
+      - "560084"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Cooke Town
+  - area_id: austin-town
+    canonical_name: Austin Town
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:29
+    lat: 12.9612736
+    lon: 77.6152935
+    pincodes:
+      - "560047"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Austin Town
+  - area_id: langford-town
+    canonical_name: Langford Town
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:31
+    lat: 12.957998
+    lon: 77.6037312
+    pincodes:
+      - "560025"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Langford Town
+  - area_id: domlur
+    canonical_name: Domlur
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:22
+    lat: 12.9624669
+    lon: 77.6381958
+    pincodes:
+      - "560071"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Domlur
+  - area_id: ashok-nagar
+    canonical_name: Ashok Nagar
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:25
+    lat: 12.9694359
+    lon: 77.6092319
+    pincodes:
+      - "560025"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Ashok Nagar
+  - area_id: majestic
+    canonical_name: Majestic
+    aliases:
+      - Majestic (KSR Bengaluru City Junction)
+      - KSR Bengaluru City Junction
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:59
+    lat: 12.9779079
+    lon: 77.5723936
+    pincodes:
+      - "560009"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kempegowda Bus Station
+  - area_id: chickpet
+    canonical_name: Chickpet
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:40
+    lat: 12.9563732
+    lon: 77.7454891
+    pincodes:
+      - "560087"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Chickpet Donne Biriyani
+  - area_id: chamarajpet
+    canonical_name: Chamarajpet
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:44
+    lat: 12.9577576
+    lon: 77.5665335
+    pincodes:
+      - "560018"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Chamarajpet
+  - area_id: gandhinagar
+    canonical_name: Gandhinagar
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:59
+    lat: 12.9771534
+    lon: 77.5800313
+    pincodes:
+      - "560009"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Gandhinagar
+  - area_id: rajajinagar
+    canonical_name: Rajajinagar
+    aliases:
+      - Rajajinagar (also West)
+      - also West
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:43
+    lat: 13.0005359
+    lon: 77.5496996
+    pincodes:
+      - "560010"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Rajajinagar
+  - area_id: sampangiramnagar
+    canonical_name: Sampangiramnagar
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: null
+    lon: null
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: needs_review
+  - area_id: kalasipalyam
+    canonical_name: Kalasipalyam
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:34
+    lat: 12.958189
+    lon: 77.5768148
+    pincodes:
+      - "560002"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kalasipalyam
+  - area_id: kr-market
+    canonical_name: KR Market
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:45
+    lat: 12.961253
+    lon: 77.5749819
+    pincodes:
+      - "560002"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: KR Market
+  - area_id: avenue-road
+    canonical_name: Avenue Road
+    aliases: []
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:58
+    lat: 12.9698305
+    lon: 77.5797105
+    pincodes:
+      - "560053"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Avenue Road
+  - area_id: basavanagudi
+    canonical_name: Basavanagudi
+    aliases:
+      - Basavanagudi (also South)
+      - also South
+    cluster: CENTRAL
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:42
+    lat: 12.9417261
+    lon: 77.5755021
+    pincodes:
+      - "560004"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Basavanagudi
+  - area_id: hebbal
+    canonical_name: Hebbal
+    aliases:
+      - Hebbal flyover
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:56
+    lat: 13.0382184
+    lon: 77.5919
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hebbal
+  - area_id: sanjay-nagar
+    canonical_name: Sanjay Nagar
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:44
+    lat: 12.9578658
+    lon: 77.6958748
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sanjay Nagar
+  - area_id: rt-nagar
+    canonical_name: RT Nagar
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:50
+    lat: 13.0227204
+    lon: 77.595715
+    pincodes:
+      - "560032"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: RT Nagar
+  - area_id: ganganagar
+    canonical_name: Ganganagar
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:55
+    lat: 13.0275463
+    lon: 77.5905718
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Ganganagar
+  - area_id: nagawara
+    canonical_name: Nagawara
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:25
+    lat: 13.0268596
+    lon: 77.618978
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Nagawara
+  - area_id: kalyan-nagar
+    canonical_name: Kalyan Nagar
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:31
+    lat: 13.0221416
+    lon: 77.6403368
+    pincodes:
+      - "560043"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kalyan Nagar
+  - area_id: hbr-layout
+    canonical_name: HBR Layout
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:24
+    lat: 13.031992
+    lon: 77.6280789
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: HBR Layout
+  - area_id: banaswadi
+    canonical_name: Banaswadi
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:32
+    lat: 13.0141618
+    lon: 77.6518539
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Banaswadi
+  - area_id: kammanahalli
+    canonical_name: Kammanahalli
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:33
+    lat: 13.0148544
+    lon: 77.6382029
+    pincodes:
+      - "560043"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kammanahalli
+  - area_id: lingarajapuram
+    canonical_name: Lingarajapuram
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:36
+    lat: 13.0093949
+    lon: 77.6267881
+    pincodes:
+      - "560084"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Lingarajapuram
+  - area_id: horamavu
+    canonical_name: Horamavu
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:2
+    lat: 13.0273312
+    lon: 77.6601508
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Horamavu
+  - area_id: hennur
+    canonical_name: Hennur
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:24
+    lat: 13.037077
+    lon: 77.6413572
+    pincodes:
+      - "560043"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hennur
+  - area_id: thanisandra
+    canonical_name: Thanisandra
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:19
+    lat: 13.0522499
+    lon: 77.6316152
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Thanisandra
+  - area_id: jakkur
+    canonical_name: Jakkur
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:17
+    lat: 13.0784743
+    lon: 77.6068938
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Jakkur
+  - area_id: yelahanka
+    canonical_name: Yelahanka
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:1
+    lat: 13.1006982
+    lon: 77.5963454
+    pincodes:
+      - "560064"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Yelahanka
+  - area_id: yelahanka-new-town
+    canonical_name: Yelahanka New Town
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:5
+    lat: 13.0978039
+    lon: 77.5811889
+    pincodes:
+      - "560064"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Yelahanka New Town
+  - area_id: yelahanka-satellite-town
+    canonical_name: Yelahanka Satellite Town
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:5
+    lat: 13.0988898
+    lon: 77.5806518
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Yelahanka Satellite Town
+  - area_id: kogilu
+    canonical_name: Kogilu
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:21
+    lat: 13.1067228
+    lon: 77.6173956
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kogilu
+  - area_id: bagalur
+    canonical_name: Bagalur
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:46
+    lat: 13.0079918
+    lon: 77.6184726
+    pincodes:
+      - "560084"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: New Bagalur Layout
+  - area_id: sahakara-nagar
+    canonical_name: Sahakara Nagar
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:15
+    lat: 13.0621474
+    lon: 77.5800614
+    pincodes:
+      - "560092"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sahakara Nagar CQAL Kids Park
+  - area_id: vidyaranyapura
+    canonical_name: Vidyaranyapura
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:8
+    lat: 13.0766407
+    lon: 77.5577315
+    pincodes:
+      - "560097"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Vidyaranyapura
+  - area_id: kodigehalli
+    canonical_name: Kodigehalli
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:30
+    lat: 13.0031666
+    lon: 77.7272835
+    pincodes:
+      - "560048"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kodigehalli
+  - area_id: byatarayanapura
+    canonical_name: Byatarayanapura
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:15
+    lat: 13.068322
+    lon: 77.591006
+    pincodes:
+      - "560092"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Byatarayanapura
+  - area_id: jalahalli
+    canonical_name: Jalahalli
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:34
+    lat: 13.0394104
+    lon: 77.5197351
+    pincodes:
+      - "560058"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Jalahalli
+  - area_id: peenya
+    canonical_name: Peenya
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:34
+    lat: 13.0330515
+    lon: 77.5332233
+    pincodes:
+      - "560058"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Peenya
+  - area_id: peenya-industrial-area
+    canonical_name: Peenya Industrial Area
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:6
+    lat: 13.0160478
+    lon: 77.5045057
+    pincodes:
+      - "560058"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Peenya Industrial Area
+  - area_id: dasarahalli
+    canonical_name: Dasarahalli
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:71
+    lat: 13.0432607
+    lon: 77.5125535
+    pincodes:
+      - "560073"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Dasarahalli
+  - area_id: nelamangala-road
+    canonical_name: Nelamangala road
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.0411462
+    lon: 77.3915529
+    pincodes:
+      - "562123"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Nelamangala Road
+  - area_id: yeshwanthpur
+    canonical_name: Yeshwanthpur
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:54
+    lat: 13.0176937
+    lon: 77.5555009
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: BMTC Depot 8 (Yeshwanthpura)
+  - area_id: mathikere
+    canonical_name: Mathikere
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:62
+    lat: 13.0333587
+    lon: 77.5581786
+    pincodes:
+      - "560054"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Mathikere
+  - area_id: ms-ramaiah
+    canonical_name: MS Ramaiah
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:49
+    lat: 13.0281331
+    lon: 77.5618375
+    pincodes:
+      - "560054"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Central Bank of India
+  - area_id: sadashiva-nagar
+    canonical_name: Sadashiva Nagar
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:50
+    lat: 13.0110193
+    lon: 77.5808641
+    pincodes:
+      - "560080"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sadashivanagar
+  - area_id: nandi-hills-road
+    canonical_name: Nandi Hills road
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.3127441
+    lon: 77.5441117
+    pincodes:
+      - "561203"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Nandi Hills Road
+  - area_id: devanahalli
+    canonical_name: Devanahalli
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.2483502
+    lon: 77.7134377
+    pincodes:
+      - "562110"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Devanahalli
+  - area_id: kempegowda-international-airport-area
+    canonical_name: Kempegowda International Airport area
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: null
+    lon: null
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: needs_review
+  - area_id: bellary-road
+    canonical_name: Bellary Road
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:2
+    lat: 13.1231026
+    lon: 77.6114373
+    pincodes:
+      - "560063"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bellary Road
+  - area_id: amruthahalli
+    canonical_name: Amruthahalli
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:16
+    lat: 13.0648426
+    lon: 77.5993429
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Amruthahalli
+  - area_id: singanayakanahalli
+    canonical_name: Singanayakanahalli
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.1478621
+    lon: 77.5693207
+    pincodes:
+      - "560119"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Singanayakanahalli
+  - area_id: bhoopasandra
+    canonical_name: Bhoopasandra
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:57
+    lat: 13.0353444
+    lon: 77.58237
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bhoopasandra
+  - area_id: dollars-colony
+    canonical_name: Dollars Colony
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:59
+    lat: 13.0413668
+    lon: 77.5678155
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Dollars Colony
+  - area_id: dinnur
+    canonical_name: Dinnur
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:50
+    lat: 13.0268586
+    lon: 77.5985884
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Dinnur
+  - area_id: lottegollahalli
+    canonical_name: Lottegollahalli
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:59
+    lat: 13.0441348
+    lon: 77.5651503
+    pincodes:
+      - "560094"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Lottegollahalli
+  - area_id: hesaraghatta-road
+    canonical_name: Hesaraghatta Road
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.0923327
+    lon: 77.4910654
+    pincodes:
+      - "560107"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hesaraghatta Road
+  - area_id: chikkabanavara
+    canonical_name: Chikkabanavara
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:65
+    lat: 13.0746538
+    lon: 77.505464
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Chikkabanavara
+  - area_id: goraguntepalya
+    canonical_name: Goraguntepalya
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:35
+    lat: 13.0269315
+    lon: 77.54409
+    pincodes:
+      - "560022"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Goraguntepalya
+  - area_id: nagasandra
+    canonical_name: Nagasandra
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:70
+    lat: 13.0479536
+    lon: 77.5001422
+    pincodes:
+      - "560073"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Nagasandra
+  - area_id: tumkur-road
+    canonical_name: Tumkur Road
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:35
+    lat: 13.0262443
+    lon: 77.5448518
+    pincodes:
+      - "560022"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Tumkur Road
+  - area_id: abbigere
+    canonical_name: Abbigere
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:65
+    lat: 13.0784176
+    lon: 77.5245316
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Abbigere
+  - area_id: sunkadakatte
+    canonical_name: Sunkadakatte
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:10
+    lat: 12.9951556
+    lon: 77.5022163
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sunkadakatte
+  - area_id: bagalagunte
+    canonical_name: Bagalagunte
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:69
+    lat: 13.0625239
+    lon: 77.4994719
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bagalagunte
+  - area_id: laggere
+    canonical_name: Laggere
+    aliases: []
+    cluster: NORTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:32
+    lat: 13.0108677
+    lon: 77.5207301
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Laggere
+  - area_id: indiranagar
+    canonical_name: Indiranagar
+    aliases:
+      - Indira Nagar
+    cluster: EAST
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:23
+    lat: 12.9732913
+    lon: 77.6404672
+    pincodes:
+      - "560008"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Indiranagar
+  - area_id: old-airport-road
+    canonical_name: Old Airport Road
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:19
+    lat: 12.9594815
+    lon: 77.6535229
+    pincodes:
+      - "560008"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: HAL Old Airport Road
+  - area_id: hal
+    canonical_name: HAL
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:27
+    lat: 12.9565103
+    lon: 77.6759082
+    pincodes:
+      - "560017"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Helicopter Division
+  - area_id: jeevan-bima-nagar
+    canonical_name: Jeevan Bima Nagar
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: null
+    lon: null
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: needs_review
+  - area_id: cv-raman-nagar
+    canonical_name: CV Raman Nagar
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:14
+    lat: 12.9850987
+    lon: 77.6631173
+    pincodes:
+      - "560093"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: DRDO Shopping complex / CV Raman Nagar PO
+  - area_id: murphy-town
+    canonical_name: Murphy Town
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:9
+    lat: 12.9802093
+    lon: 77.6273767
+    pincodes:
+      - "560008"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hoysala Nagar
+  - area_id: baiyappanahalli
+    canonical_name: Baiyappanahalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:13
+    lat: 12.9907594
+    lon: 77.6523612
+    pincodes:
+      - "560033"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Baiyappanahalli
+  - area_id: old-madras-road
+    canonical_name: Old Madras Road
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:10
+    lat: 13.0179099
+    lon: 77.7060427
+    pincodes:
+      - "560049"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Old Madras Road
+  - area_id: kr-puram
+    canonical_name: KR Puram
+    aliases:
+      - Krishnarajapura
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:14
+    lat: 13.007516
+    lon: 77.695935
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: KR Puram
+  - area_id: ramamurthy-nagar
+    canonical_name: Ramamurthy Nagar
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:15
+    lat: 13.0120218
+    lon: 77.6777817
+    pincodes:
+      - "560016"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Ramamurthy Nagar
+  - area_id: mahadevapura
+    canonical_name: Mahadevapura
+    aliases:
+      - Mahadevpura
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:13
+    lat: 12.9965445
+    lon: 77.6927176
+    pincodes:
+      - "560048"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Singayyanapalya
+  - area_id: marathahalli
+    canonical_name: Marathahalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:45
+    lat: 12.9552572
+    lon: 77.6984163
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Marathahalli
+  - area_id: kundalahalli
+    canonical_name: Kundalahalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:36
+    lat: 12.977594
+    lon: 77.7155586
+    pincodes:
+      - "560048"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kundalahalli
+  - area_id: brookefield
+    canonical_name: Brookefield
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:42
+    lat: 12.9652094
+    lon: 77.717936
+    pincodes:
+      - "560037"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Brookefield
+  - area_id: itpl-whitefield
+    canonical_name: ITPL / Whitefield
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:33
+    lat: 12.9863497
+    lon: 77.7325809
+    pincodes:
+      - "560066"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Holiday Inn Express Bengaluru Whitefield ITPL
+  - area_id: whitefield
+    canonical_name: Whitefield
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:30
+    lat: 12.9957428
+    lon: 77.7579489
+    pincodes:
+      - "560067"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Whitefield (Kadugodi)
+  - area_id: varthur
+    canonical_name: Varthur
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:40
+    lat: 12.9406508
+    lon: 77.746988
+    pincodes:
+      - "560087"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Varthur
+  - area_id: gunjur
+    canonical_name: Gunjur
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:50
+    lat: 12.9209772
+    lon: 77.7361016
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Gunjur
+  - area_id: hoodi
+    canonical_name: Hoodi
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:29
+    lat: 12.9959233
+    lon: 77.7192796
+    pincodes:
+      - "560048"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hoodi
+  - area_id: kadugodi
+    canonical_name: Kadugodi
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:30
+    lat: 12.9957428
+    lon: 77.7579489
+    pincodes:
+      - "560067"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Whitefield (Kadugodi)
+  - area_id: hope-farm
+    canonical_name: Hope Farm
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:31
+    lat: 12.9872969
+    lon: 77.7538838
+    pincodes:
+      - "560067"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hopefarm Channasandra
+  - area_id: channasandra
+    canonical_name: Channasandra
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:31
+    lat: 12.9872969
+    lon: 77.7538838
+    pincodes:
+      - "560067"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hopefarm Channasandra
+  - area_id: thubarahalli
+    canonical_name: Thubarahalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:37
+    lat: 12.9547872
+    lon: 77.7213154
+    pincodes:
+      - "560066"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Thubarahalli
+  - area_id: munnekolala
+    canonical_name: Munnekolala
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:41
+    lat: 12.9480839
+    lon: 77.7090175
+    pincodes:
+      - "560037"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Munekolala
+  - area_id: bellandur
+    canonical_name: Bellandur
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:47
+    lat: 12.9320495
+    lon: 77.6842915
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bellandur
+  - area_id: kadubeesanahalli
+    canonical_name: Kadubeesanahalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:48
+    lat: 12.9375949
+    lon: 77.7010704
+    pincodes:
+      - "560103"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Panathur Main Road
+  - area_id: panathur
+    canonical_name: Panathur
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:48
+    lat: 12.9351457
+    lon: 77.7047541
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Panathur
+  - area_id: doddanekundi
+    canonical_name: Doddanekundi
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:43
+    lat: 12.9713194
+    lon: 77.6964768
+    pincodes:
+      - "560037"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Doddanekundi
+  - area_id: aecs-layout
+    canonical_name: AECS Layout
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:42
+    lat: 12.964118
+    lon: 77.7130369
+    pincodes:
+      - "560037"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: AECS Layout
+  - area_id: kodihalli
+    canonical_name: Kodihalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:20
+    lat: 12.9635497
+    lon: 77.6460411
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kodihalli
+  - area_id: kaggadasapura
+    canonical_name: Kaggadasapura
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:17
+    lat: 12.9812262
+    lon: 77.6745845
+    pincodes:
+      - "560093"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kaggadasapura
+  - area_id: vignan-nagar
+    canonical_name: Vignan Nagar
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: null
+    lon: null
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: needs_review
+  - area_id: mahadevpura
+    canonical_name: Mahadevpura
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:13
+    lat: 12.9968412
+    lon: 77.6928386
+    pincodes:
+      - "560048"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Mahadevpura Police Station
+  - area_id: krishnarajapura
+    canonical_name: Krishnarajapura
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:20
+    lat: 12.9999024
+    lon: 77.6776703
+    pincodes:
+      - "560016"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Krishnarajapura
+  - area_id: hoskote
+    canonical_name: Hoskote
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.0318443
+    lon: 77.7618779
+    pincodes:
+      - "560067"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sobha Amethyst & Adamus
+  - area_id: budigere-cross
+    canonical_name: Budigere Cross
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.0462134
+    lon: 77.7504125
+    pincodes:
+      - "560049"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Budigere Cross
+  - area_id: avalahalli
+    canonical_name: Avalahalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:93
+    lat: 12.9459464
+    lon: 77.5409354
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Avalahalli
+  - area_id: sarjapur-road
+    canonical_name: Sarjapur Road
+    aliases:
+      - Sarjapur Road (north end)
+      - north end
+    cluster: EAST
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:72
+    lat: 12.9243414
+    lon: 77.6448784
+    pincodes:
+      - "560034"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sarjapur Road
+  - area_id: carmelaram
+    canonical_name: Carmelaram
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:50
+    lat: 12.9111998
+    lon: 77.7065133
+    pincodes:
+      - "560035"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Carmelaram
+  - area_id: kasavanahalli
+    canonical_name: Kasavanahalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:31
+    lat: 12.8977737
+    lon: 77.6745075
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kasavanahalli
+  - area_id: harlur
+    canonical_name: Harlur
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:31
+    lat: 12.9058923
+    lon: 77.675465
+    pincodes:
+      - "560035"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: BRS Global Centre For Excellence
+  - area_id: choodasandra
+    canonical_name: Choodasandra
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.8883623
+    lon: 77.6799727
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Choodasandra
+  - area_id: basavanapura
+    canonical_name: Basavanapura
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:11
+    lat: 13.0093485
+    lon: 77.7108379
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Basavanapura
+  - area_id: hagadur
+    canonical_name: Hagadur
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:39
+    lat: 12.9649204
+    lon: 77.7558746
+    pincodes:
+      - "560066"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hagadur Road
+  - area_id: immadihalli
+    canonical_name: Immadihalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:39
+    lat: 12.9663991
+    lon: 77.762046
+    pincodes:
+      - "560066"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Immadihalli
+  - area_id: nallurahalli
+    canonical_name: Nallurahalli
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:36
+    lat: 12.9766408
+    lon: 77.7248845
+    pincodes:
+      - "560066"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Nallurahalli
+  - area_id: epip-zone
+    canonical_name: EPIP Zone
+    aliases: []
+    cluster: EAST
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:36
+    lat: 12.9781922
+    lon: 77.7246451
+    pincodes:
+      - "560066"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: EPIP Zone
+  - area_id: jayanagar
+    canonical_name: Jayanagar
+    aliases:
+      - Jayanagar (blocks 1 to 9)
+      - blocks 1 to 9
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:8
+    lat: 12.9292731
+    lon: 77.5824229
+    pincodes:
+      - "560041"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Jayanagar
+  - area_id: jp-nagar
+    canonical_name: JP Nagar
+    aliases:
+      - JP Nagar (phases 1 to 9)
+      - phases 1 to 9
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:15
+    lat: 12.9096941
+    lon: 77.5866067
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: JP Nagar
+  - area_id: banashankari
+    canonical_name: Banashankari
+    aliases:
+      - Banashankari (1st to 3rd stage)
+      - 1st to 3rd stage
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:96
+    lat: 12.9278196
+    lon: 77.556621
+    pincodes:
+      - "560050"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Banashankari
+  - area_id: btm-layout
+    canonical_name: BTM Layout
+    aliases:
+      - BTM Layout (1st and 2nd stage)
+      - 1st and 2nd stage
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:18
+    lat: 12.9140008
+    lon: 77.6102821
+    pincodes:
+      - "560076"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: BTM Layout
+  - area_id: koramangala
+    canonical_name: Koramangala
+    aliases:
+      - Koramangala (1st to 8th block)
+      - 1st to 8th block
+      - Sony World signal
+      - Sony World
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:27
+    lat: 12.9357366
+    lon: 77.624081
+    pincodes:
+      - "560034"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Koramangala
+  - area_id: hsr-layout
+    canonical_name: HSR Layout
+    aliases:
+      - HSR Layout (sectors 1 to 7)
+      - sectors 1 to 7
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:72
+    lat: 12.9116225
+    lon: 77.6388622
+    pincodes:
+      - "560102"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: HSR Layout
+  - area_id: bommanahalli
+    canonical_name: Bommanahalli
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:63
+    lat: 12.9034581
+    lon: 77.6230028
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bommanahalli
+  - area_id: hongasandra
+    canonical_name: Hongasandra
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:64
+    lat: 12.8986261
+    lon: 77.6286732
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hongasandra
+  - area_id: begur
+    canonical_name: Begur
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:37
+    lat: 12.8633887
+    lon: 77.6130112
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Begur
+  - area_id: hulimavu
+    canonical_name: Hulimavu
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:57
+    lat: 12.8773486
+    lon: 77.6028031
+    pincodes:
+      - "560076"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hulimavu
+  - area_id: arekere
+    canonical_name: Arekere
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:56
+    lat: 12.8872086
+    lon: 77.5960493
+    pincodes:
+      - "560076"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Arekere
+  - area_id: bannerghatta-road
+    canonical_name: Bannerghatta Road
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:23
+    lat: 12.9409763
+    lon: 77.6024077
+    pincodes:
+      - "560029"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bannerghatta Road
+  - area_id: gottigere
+    canonical_name: Gottigere
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:37
+    lat: 12.8565317
+    lon: 77.5877237
+    pincodes:
+      - "560083"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Gottigere
+  - area_id: kothanur
+    canonical_name: Kothanur
+    aliases:
+      - Kothanur (south)
+      - south
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:41
+    lat: 12.8701259
+    lon: 77.5820178
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kothanur
+  - area_id: uttarahalli
+    canonical_name: Uttarahalli
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:49
+    lat: 12.9055682
+    lon: 77.5455438
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Uttarahalli
+  - area_id: kengeri
+    canonical_name: Kengeri
+    aliases:
+      - Kengeri (also West)
+      - also West
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:21
+    lat: 12.9176571
+    lon: 77.4837568
+    pincodes:
+      - "560060"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kengeri
+  - area_id: vasanthapura
+    canonical_name: Vasanthapura
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:48
+    lat: 12.8894951
+    lon: 77.5596744
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Vasanthapura
+  - area_id: konanakunte
+    canonical_name: Konanakunte
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:44
+    lat: 12.8792861
+    lon: 77.5697529
+    pincodes:
+      - "560062"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Konanakunte
+  - area_id: talaghattapura
+    canonical_name: Talaghattapura
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: null
+    lon: null
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: needs_review
+  - area_id: kanakapura-road
+    canonical_name: Kanakapura Road
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:52
+    lat: 12.8559023
+    lon: 77.5258042
+    pincodes:
+      - "560083"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kanakapura Road
+  - area_id: subramanyapura
+    canonical_name: Subramanyapura
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:51
+    lat: 12.8992578
+    lon: 77.5321721
+    pincodes:
+      - "560061"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Subramanyapura
+  - area_id: padmanabhanagar
+    canonical_name: Padmanabhanagar
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:2
+    lat: 12.9181024
+    lon: 77.5576638
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Padmanabhanagar Park
+  - area_id: girinagar
+    canonical_name: Girinagar
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:95
+    lat: 12.9401439
+    lon: 77.5444995
+    pincodes:
+      - "560085"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Girinagar
+  - area_id: hosakerehalli
+    canonical_name: Hosakerehalli
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:112
+    lat: 12.9299371
+    lon: 77.5374237
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hosakerehalli
+  - area_id: bull-temple-road
+    canonical_name: Bull Temple Road
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:42
+    lat: 12.9528287
+    lon: 77.5676121
+    pincodes:
+      - "560004"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bull Temple Road
+  - area_id: wilson-garden
+    canonical_name: Wilson Garden
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:35
+    lat: 12.9489339
+    lon: 77.5968273
+    pincodes:
+      - "560027"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Wilson Garden
+  - area_id: lakkasandra
+    canonical_name: Lakkasandra
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:23
+    lat: 12.9381829
+    lon: 77.6002563
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Lakkasandra
+  - area_id: adugodi
+    canonical_name: Adugodi
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:24
+    lat: 12.9440234
+    lon: 77.6088867
+    pincodes:
+      - "560030"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Adugodi
+  - area_id: madiwala
+    canonical_name: Madiwala
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:20
+    lat: 12.9218931
+    lon: 77.6177348
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Madiwala
+  - area_id: silk-board
+    canonical_name: Silk Board
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:18
+    lat: 12.9168583
+    lon: 77.6222833
+    pincodes:
+      - "560102"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Silk Board
+  - area_id: electronic-city
+    canonical_name: Electronic City
+    aliases:
+      - Electronic City (phase 1 and 2)
+      - phase 1 and 2
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.8487599
+    lon: 77.648253
+    pincodes:
+      - "560100"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Prime City Apartments
+  - area_id: bommasandra
+    canonical_name: Bommasandra
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.8160161
+    lon: 77.6892217
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bommasandra
+  - area_id: singasandra
+    canonical_name: Singasandra
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:66
+    lat: 12.8787382
+    lon: 77.642089
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Singasandra
+  - area_id: hosa-road
+    canonical_name: Hosa Road
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:66
+    lat: 12.8705392
+    lon: 77.6539782
+    pincodes:
+      - "560068"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hosa Road
+  - area_id: harlur-road
+    canonical_name: Harlur Road
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:31
+    lat: 12.9058923
+    lon: 77.675465
+    pincodes:
+      - "560035"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: BRS Global Centre For Excellence
+  - area_id: parangi-palya
+    canonical_name: Parangi Palya
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: null
+    lon: null
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: needs_review
+  - area_id: agara
+    canonical_name: Agara
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:71
+    lat: 12.9091524
+    lon: 77.6438684
+    pincodes:
+      - "560102"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Agara
+  - area_id: ejipura
+    canonical_name: Ejipura
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:26
+    lat: 12.945245
+    lon: 77.6274776
+    pincodes:
+      - "560095"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Ejipura
+  - area_id: viveknagar
+    canonical_name: Viveknagar
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:26
+    lat: 12.9529247
+    lon: 77.6231374
+    pincodes:
+      - "560047"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Viveknagar
+  - area_id: lalbagh
+    canonical_name: Lalbagh
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:41
+    lat: 12.9465339
+    lon: 77.5799954
+    pincodes:
+      - "560004"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Lalbagh
+  - area_id: chikkalasandra
+    canonical_name: Chikkalasandra
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:50
+    lat: 12.9121916
+    lon: 77.5476337
+    pincodes:
+      - "560061"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Chikkalasandra
+  - area_id: raghuvanahalli
+    canonical_name: Raghuvanahalli
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.0850111
+    lon: 77.7600477
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Raghuvanahalli
+  - area_id: anjanapura
+    canonical_name: Anjanapura
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:40
+    lat: 12.8601312
+    lon: 77.5540587
+    pincodes:
+      - "560108"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Anjanapura
+  - area_id: yelachenahalli
+    canonical_name: Yelachenahalli
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:46
+    lat: 12.9006508
+    lon: 77.569226
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Yelachenahalli
+  - area_id: kumaraswamy-layout
+    canonical_name: Kumaraswamy Layout
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:3
+    lat: 12.9150398
+    lon: 77.5678879
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kumaraswamy Layout
+  - area_id: isro-layout
+    canonical_name: ISRO Layout
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:5
+    lat: 12.8974283
+    lon: 77.5573828
+    pincodes:
+      - "560111"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: ISRO Layout
+  - area_id: puttenahalli
+    canonical_name: Puttenahalli
+    aliases:
+      - Puttenahalli (JP Nagar)
+      - JP Nagar
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:55
+    lat: 12.8950778
+    lon: 77.5849188
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Puttenahalli
+  - area_id: mico-layout
+    canonical_name: Mico Layout
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:18
+    lat: 12.9129858
+    lon: 77.6037799
+    pincodes:
+      - "560076"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: MICO Layout
+  - area_id: bilekahalli
+    canonical_name: Bilekahalli
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:60
+    lat: 12.9046331
+    lon: 77.6070945
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bilekahalli
+  - area_id: kudlu-gate
+    canonical_name: Kudlu Gate
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:65
+    lat: 12.8899259
+    lon: 77.6392156
+    pincodes:
+      - "560068"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kudlu Gate
+  - area_id: haralur
+    canonical_name: Haralur
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:31
+    lat: 12.9044856
+    lon: 77.6654434
+    pincodes:
+      - "560103"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Haralur
+  - area_id: akshayanagar
+    canonical_name: Akshayanagar
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:37
+    lat: 12.8750432
+    lon: 77.6164914
+    pincodes:
+      - "560076"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sparkx Auto Detailing, Car Wash, PPF, Ceramic Coating, Graphene
+      coating, Sun film,[Akshayanagar, DLF Newtown] Yelenahalli Main Road DLF
+      Newtown, Akshayanagar
+  - area_id: mylasandra
+    canonical_name: Mylasandra
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:21
+    lat: 12.9160293
+    lon: 77.497544
+    pincodes:
+      - "560059"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Mylasandra
+  - area_id: chandapura
+    canonical_name: Chandapura
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.8009043
+    lon: 77.7114908
+    pincodes:
+      - "560081"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Chandapura
+  - area_id: anekal
+    canonical_name: Anekal
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.7836552
+    lon: 77.7461411
+    pincodes:
+      - "562107"
+    radius_m: 1500
+    nearest_landmarks: &a1 []
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Nova Granites (India) Ltd
+  - area_id: jigani
+    canonical_name: Jigani
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.7756195
+    lon: 77.6324661
+    pincodes:
+      - "560105"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Rashi Granite Export India Pvt Ltd
+  - area_id: attibele
+    canonical_name: Attibele
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.7751249
+    lon: 77.7709216
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Attibele
+  - area_id: vijayanagar
+    canonical_name: Vijayanagar
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:73
+    lat: 12.9709537
+    lon: 77.5373851
+    pincodes:
+      - "560040"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Vijayanagar
+  - area_id: basaveshwaranagar
+    canonical_name: Basaveshwaranagar
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:43
+    lat: 12.9937572
+    lon: 77.5391325
+    pincodes:
+      - "560079"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Basaveshwaranagar
+  - area_id: mahalakshmi-layout
+    canonical_name: Mahalakshmi Layout
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:40
+    lat: 13.0113153
+    lon: 77.5446972
+    pincodes:
+      - "560086"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Mahalakshmi Layout
+  - area_id: nandini-layout
+    canonical_name: Nandini Layout
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:38
+    lat: 13.0125961
+    lon: 77.5333145
+    pincodes:
+      - "560096"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Nandini Layout
+  - area_id: srirampura
+    canonical_name: Srirampura
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:57
+    lat: 12.9965408
+    lon: 77.5633115
+    pincodes:
+      - "560021"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Srirampura
+  - area_id: sriramapura
+    canonical_name: Sriramapura
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.8715399
+    lon: 77.6842714
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sriramapura
+  - area_id: kamakshipalya
+    canonical_name: Kamakshipalya
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:68
+    lat: 12.9858669
+    lon: 77.5331755
+    pincodes:
+      - "560079"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kamakshipalya
+  - area_id: magadi-road
+    canonical_name: Magadi Road
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:87
+    lat: 12.975608
+    lon: 77.5553564
+    pincodes:
+      - "560023"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Magadi Road
+  - area_id: chord-road
+    canonical_name: Chord Road
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:85
+    lat: 12.9736288
+    lon: 77.5416649
+    pincodes:
+      - "560040"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Chord Road
+  - area_id: nagarbhavi
+    canonical_name: Nagarbhavi
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:79
+    lat: 12.9512353
+    lon: 77.519054
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Nagarbhavi
+  - area_id: rajarajeshwari-nagar
+    canonical_name: Rajarajeshwari Nagar
+    aliases:
+      - RR Nagar
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:23
+    lat: 12.9274413
+    lon: 77.5155224
+    pincodes:
+      - "560098"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Rajarajeshwari Nagar
+  - area_id: rr-nagar
+    canonical_name: RR Nagar
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:22
+    lat: 12.9314733
+    lon: 77.5290964
+    pincodes:
+      - "560039"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sobha Valley View
+  - area_id: kengeri-satellite-town
+    canonical_name: Kengeri Satellite Town
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:19
+    lat: 12.9229728
+    lon: 77.4842926
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kengeri
+  - area_id: jnanabharathi
+    canonical_name: Jnanabharathi
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:24
+    lat: 12.935401
+    lon: 77.5121817
+    pincodes:
+      - "560056"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Jnanabharathi
+  - area_id: mysore-road
+    canonical_name: Mysore Road
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:94
+    lat: 12.9466619
+    lon: 77.5300896
+    pincodes:
+      - "560039"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Mysore Road
+  - area_id: bapuji-nagar
+    canonical_name: Bapuji Nagar
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:90
+    lat: 12.9556699
+    lon: 77.5402492
+    pincodes:
+      - "560026"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bapuji Nagar
+  - area_id: hosahalli
+    canonical_name: Hosahalli
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:84
+    lat: 12.9660431
+    lon: 77.5414979
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hosahalli
+  - area_id: attiguppe
+    canonical_name: Attiguppe
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:83
+    lat: 12.9618745
+    lon: 77.5335505
+    pincodes:
+      - "560040"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Attiguppe
+  - area_id: govindrajnagar
+    canonical_name: Govindrajnagar
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: null
+    lon: null
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: needs_review
+  - area_id: moodalapalya
+    canonical_name: Moodalapalya
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:76
+    lat: 12.9721131
+    lon: 77.5215397
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Moodalapalya
+  - area_id: papareddypalya
+    canonical_name: Papareddypalya
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:26
+    lat: 12.974601
+    lon: 77.507928
+    pincodes:
+      - "560091"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Papareddypalya
+  - area_id: kamalanagar
+    canonical_name: Kamalanagar
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:45
+    lat: 12.9948861
+    lon: 77.5379386
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kamalanagar BWSSB Service Station
+  - area_id: mallathahalli
+    canonical_name: Mallathahalli
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:26
+    lat: 12.969649
+    lon: 77.5023618
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Mallathahalli
+  - area_id: herohalli
+    canonical_name: Herohalli
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:14
+    lat: 12.9912345
+    lon: 77.4870119
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Herohalli
+  - area_id: kenchenahalli
+    canonical_name: Kenchenahalli
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: North
+    ward_id: 2:3
+    lat: 13.1200124
+    lon: 77.5849342
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Kenchenahalli
+  - area_id: pattanagere
+    canonical_name: Pattanagere
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:21
+    lat: 12.9200602
+    lon: 77.506701
+    pincodes:
+      - "560098"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Pattanagere
+  - area_id: banashankari-3rd-stage
+    canonical_name: Banashankari 3rd stage
+    aliases:
+      - Banashankari 3rd stage (west)
+      - west
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:95
+    lat: 12.9315578
+    lon: 77.5479272
+    pincodes:
+      - "560085"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Banashankari 3rd Stage
+  - area_id: kumbalgodu
+    canonical_name: Kumbalgodu
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: null
+    lon: null
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: needs_review
+  - area_id: bidadi
+    canonical_name: Bidadi
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.7988507
+    lon: 77.3869947
+    pincodes:
+      - "562109"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Bidadi
+  - area_id: ramohalli
+    canonical_name: Ramohalli
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.9068193
+    lon: 77.4203949
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Ramohalli
+  - area_id: tavarekere
+    canonical_name: Tavarekere
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:19
+    lat: 12.9220045
+    lon: 77.6096347
+    pincodes:
+      - "560029"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Tavarekere
+  - area_id: nayandahalli
+    canonical_name: Nayandahalli
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:81
+    lat: 12.9413253
+    lon: 77.5212118
+    pincodes:
+      - "560039"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Nayandahalli
+  - area_id: deepanjali-nagar
+    canonical_name: Deepanjali Nagar
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:94
+    lat: 12.9520333
+    lon: 77.5369961
+    pincodes:
+      - "560026"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Deepanjali Nagar
+  - area_id: rajendra-nagar
+    canonical_name: Rajendra Nagar
+    aliases: []
+    cluster: WEST
+    zone_old: null
+    corporation_new: West
+    ward_id: 5:106
+    lat: 12.9291744
+    lon: 77.573671
+    pincodes:
+      - "560070"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Krishna Rajendra Road
+  - area_id: chamrajpet
+    canonical_name: Chamrajpet
+    aliases:
+      - Chamrajpet (west part)
+      - west part
+    cluster: WEST
+    zone_old: null
+    corporation_new: Central
+    ward_id: 1:44
+    lat: 12.9584184
+    lon: 77.5629161
+    pincodes:
+      - "560018"
+    radius_m: 1500
+    nearest_landmarks: []
+    city: Bengaluru
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Chamarajapete
+  - area_id: hosakote
+    canonical_name: Hosakote
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 12.6997878
+    lon: 77.4750823
+    pincodes:
+      - "562112"
+    radius_m: 1500
+    nearest_landmarks: *a1
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hosakote
+  - area_id: nelamangala
+    canonical_name: Nelamangala
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.1149134
+    lon: 77.3825603
+    pincodes:
+      - "562123"
+    radius_m: 1500
+    nearest_landmarks: *a1
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: ABB India Limited
+  - area_id: doddaballapur
+    canonical_name: Doddaballapur
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: 13.2929583
+    lon: 77.5431463
+    pincodes:
+      - "561203"
+    radius_m: 1500
+    nearest_landmarks: *a1
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Doddaballapura
+  - area_id: ramanagara-road
+    canonical_name: Ramanagara road
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: South
+    ward_id: 4:62
+    lat: 12.8964767
+    lon: 77.6216675
+    pincodes:
+      - "560068"
+    radius_m: 1500
+    nearest_landmarks: *a1
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Sai Accotax India Pvt Ltd
+  - area_id: sarjapur-outskirts
+    canonical_name: Sarjapur outskirts
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: null
+    ward_id: null
+    lat: null
+    lon: null
+    pincodes: []
+    radius_m: 1500
+    nearest_landmarks: *a1
+    city: FRINGE
+    verified: false
+    geocode_status: needs_review
+  - area_id: hoskote-road
+    canonical_name: Hoskote road
+    aliases: []
+    cluster: SOUTH
+    zone_old: null
+    corporation_new: East
+    ward_id: 3:32
+    lat: 12.9806346
+    lon: 77.7719489
+    pincodes:
+      - "560066"
+    radius_m: 1500
+    nearest_landmarks: *a1
+    city: FRINGE
+    verified: false
+    geocode_status: geocoded
+    geocode_source: Nominatim / OpenStreetMap
+    geocode_label: Hoskote Road
